@@ -7,11 +7,11 @@
   "fmax_mhz": 158.4,
   "luts": 1084,
   "ffs": 1538,
+  "dsps": 0,
+  "bram": 0,
   "logic_levels": 7,
   "startpoint": "mbuf_reg[2][7]/C",
-  "endpoint": "m_match_id_reg[1]/R",
-  "dsps": 0,
-  "bram": 0
+  "endpoint": "m_match_id_reg[1]/R"
  },
  {
   "period_ns": 5.5,
@@ -35,10 +35,10 @@
   "fmax_mhz": 157.9,
   "luts": 1211,
   "ffs": 1543,
+  "dsps": 0,
+  "bram": 0,
   "logic_levels": 10,
   "startpoint": "hdr_reg[13][4]/C",
-  "endpoint": "d2_post_reg[0]/D",
-  "dsps": 0,
-  "bram": 0
+  "endpoint": "d2_post_reg[0]/D"
  }
 ]

@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
-| Date         : Wed Dec  2 13:07:37 2026
+| Date         : Wed Dec  2 13:38:01 2026
 | Host         : UAL-SD0119N0 running 64-bit major release  (build 9200)
 | Command      : report_timing_summary -file {%TEMP%\mdp_synth\p6.4/timing_summary.rpt} -max_paths 5
 | Design       : mdp_parser
