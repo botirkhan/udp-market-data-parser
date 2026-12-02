@@ -87,7 +87,7 @@
      24
     ]
    },
-   "log": "C:\\Users\\UAL-LA~1\\AppData\\Local\\Temp\\mdp_build\\clean\\xsim_s100_g0_r100.log",
+   "log": "xsim_s100_g0_r100.log",
    "lat_summary": {
     "add": "3 / 3.00 / 3",
     "trade": "3 / 3.00 / 3",
@@ -186,7 +186,7 @@
      24
     ]
    },
-   "log": "C:\\Users\\UAL-LA~1\\AppData\\Local\\Temp\\mdp_build\\clean\\xsim_s1_g10_r90.log",
+   "log": "xsim_s1_g10_r90.log",
    "lat_summary": {
     "add": "3 / 3.00 / 3",
     "trade": "3 / 3.01 / 6",
@@ -285,7 +285,7 @@
      24
     ]
    },
-   "log": "C:\\Users\\UAL-LA~1\\AppData\\Local\\Temp\\mdp_build\\clean\\xsim_s2_g30_r70.log",
+   "log": "xsim_s2_g30_r70.log",
    "lat_summary": {
     "cancel": "3 / 3.17 / 8",
     "trade": "3 / 3.02 / 8",
@@ -384,7 +384,7 @@
      24
     ]
    },
-   "log": "C:\\Users\\UAL-LA~1\\AppData\\Local\\Temp\\mdp_build\\clean\\xsim_s3_g50_r50.log",
+   "log": "xsim_s3_g50_r50.log",
    "lat_summary": {
     "trade": "3 / 3.01 / 7",
     "add": "3 / 3.00 / 3",
@@ -483,7 +483,7 @@
      24
     ]
    },
-   "log": "C:\\Users\\UAL-LA~1\\AppData\\Local\\Temp\\mdp_build\\clean\\xsim_s4_g20_r80.log",
+   "log": "xsim_s4_g20_r80.log",
    "lat_summary": {
     "trade": "3 / 3.01 / 6",
     "add": "3 / 3.00 / 3",
@@ -582,7 +582,7 @@
      24
     ]
    },
-   "log": "C:\\Users\\UAL-LA~1\\AppData\\Local\\Temp\\mdp_build\\clean\\xsim_s5_g10_r90.log",
+   "log": "xsim_s5_g10_r90.log",
    "lat_summary": {
     "add": "3 / 3.00 / 3",
     "trade": "3 / 3.01 / 7",
@@ -681,7 +681,7 @@
      24
     ]
    },
-   "log": "C:\\Users\\UAL-LA~1\\AppData\\Local\\Temp\\mdp_build\\clean\\xsim_s6_g30_r70.log",
+   "log": "xsim_s6_g30_r70.log",
    "lat_summary": {
     "cancel": "3 / 3.19 / 8",
     "add": "3 / 3.00 / 3",
@@ -780,7 +780,7 @@
      24
     ]
    },
-   "log": "C:\\Users\\UAL-LA~1\\AppData\\Local\\Temp\\mdp_build\\clean\\xsim_s7_g50_r50.log",
+   "log": "xsim_s7_g50_r50.log",
    "lat_summary": {
     "add": "3 / 3.00 / 3",
     "cancel": "3 / 3.23 / 11",
@@ -879,7 +879,7 @@
      24
     ]
    },
-   "log": "C:\\Users\\UAL-LA~1\\AppData\\Local\\Temp\\mdp_build\\clean\\xsim_s8_g20_r80.log",
+   "log": "xsim_s8_g20_r80.log",
    "lat_summary": {
     "trade": "3 / 3.01 / 6",
     "add": "3 / 3.00 / 3",

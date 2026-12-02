@@ -229,7 +229,7 @@ def one_run(d, seed, npkts, gap, ready, label):
         "time_s": round(dt, 1), "kinds": dict(Counter(kinds)),
         "lat": {mdp.TYPE_NAME[t]: v for t, v in lat.items()},
         "sof_lat": {mdp.TYPE_NAME[t]: v for t, v in sof.items()},
-        "coverage": cov, "log": str(log),
+        "coverage": cov, "log": log.name,
     }
 
 
