@@ -3,7 +3,7 @@ Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanc
 | Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
 | Date         : Wed Dec  2 13:14:43 2026
 | Host         : UAL-SD0119N0 running 64-bit major release  (build 9200)
-| Command      : report_utilization -file {C:\Users\UAL-LA~1\AppData\Local\Temp\mdp_synth\p5.0/utilization.rpt}
+| Command      : report_utilization -file {%TEMP%\mdp_synth\p5.0/utilization.rpt}
 | Design       : mdp_parser
 | Device       : xc7a100tcsg324-1
 | Speed File   : -1

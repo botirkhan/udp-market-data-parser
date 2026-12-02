@@ -87,7 +87,10 @@ def main():
              "logic_levels": int(s["logic_levels"]), "startpoint": s["startpoint"],
              "endpoint": s["endpoint"]}
         for rpt in ("utilization.rpt", "timing_summary.rpt", "critical_path.rpt"):
-            shutil.copy(out / rpt, ROOT / "reports" / f"p{p}_{rpt}")
+            text = (out / rpt).read_text()
+            for tmp in {tempfile.gettempdir(), os.path.realpath(tempfile.gettempdir())}:
+                text = text.replace(tmp, "%TEMP%")          # no local paths in the repo
+            (ROOT / "reports" / f"p{p}_{rpt}").write_text(text)
         rows.append(r)
         print(f"[synth] {p} ns: WNS {wns:+.3f} ns, {'MET' if wns >= 0 else 'NOT met'}, "
               f"~{r['fmax_mhz']} MHz, {r['luts']} LUTs, {r['ffs']} FFs, {r['logic_levels']} levels")
