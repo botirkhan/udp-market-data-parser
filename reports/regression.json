@@ -1,0 +1,1281 @@
+{
+ "clean": [
+  {
+   "label": "line-rate",
+   "seed": 100,
+   "gap": 0,
+   "ready": 100,
+   "pkts": 3000,
+   "beats": 67562,
+   "bytes": 529943,
+   "msgs": 11044,
+   "out_msgs": 11044,
+   "mismatches": 0,
+   "checks": 99411,
+   "cycles": 67763,
+   "sva_fail": 0,
+   "stats": {
+    "pkts": 3000,
+    "accepted": 2001,
+    "runt": 27,
+    "not_ipv4": 282,
+    "bad_hdr": 88,
+    "bad_cksum": 111,
+    "fragment": 107,
+    "not_udp": 124,
+    "filtered": 260,
+    "msgs": 11044,
+    "unknown": 437,
+    "bad_len": 361,
+    "truncated": 87,
+    "malformed": 87,
+    "sva_fail": 0,
+    "cycles": 67763
+   },
+   "exp_stats": {
+    "accepted": 2001,
+    "runt": 27,
+    "not_ipv4": 282,
+    "bad_hdr": 88,
+    "bad_cksum": 111,
+    "fragment": 107,
+    "not_udp": 124,
+    "filtered": 260,
+    "msgs": 11044,
+    "unknown": 437,
+    "bad_len": 361,
+    "truncated": 87,
+    "malformed": 87,
+    "pkts": 3000
+   },
+   "errors": [],
+   "pass": true,
+   "time_s": 4.7,
+   "kinds": {
+    "good": 1598,
+    "arp": 101,
+    "tcp": 124,
+    "malformed_len": 87,
+    "runt": 89,
+    "wrong_ip": 98,
+    "fragment": 107,
+    "ihl_lt5": 29,
+    "good_long": 137,
+    "good_trailer": 86,
+    "truncated": 93,
+    "bad_cksum": 111,
+    "ipv6": 99,
+    "bad_udp_len": 59,
+    "ver6": 20,
+    "wrong_port": 162
+   },
+   "coverage": {
+    "frame kinds": [
+     16,
+     16
+    ],
+    "msg type x start lane": [
+     24,
+     24
+    ],
+    "vlan x ihl (good pkts)": [
+     22,
+     22
+    ],
+    "msg type x end lane": [
+     24,
+     24
+    ]
+   },
+   "log": "C:\\Users\\UAL-LA~1\\AppData\\Local\\Temp\\mdp_build\\clean\\xsim_s100_g0_r100.log",
+   "lat_summary": {
+    "add": "3 / 3.00 / 3",
+    "trade": "3 / 3.00 / 3",
+    "cancel": "3 / 3.00 / 3"
+   },
+   "sof_lat_summary": {
+    "add": "12 / 38.01 / 168",
+    "trade": "11 / 37.47 / 164",
+    "cancel": "10 / 36.75 / 158"
+   }
+  },
+  {
+   "label": "stress",
+   "seed": 1,
+   "gap": 10,
+   "ready": 90,
+   "pkts": 3000,
+   "beats": 70659,
+   "bytes": 555040,
+   "msgs": 11882,
+   "out_msgs": 11882,
+   "mismatches": 0,
+   "checks": 106953,
+   "cycles": 79937,
+   "sva_fail": 0,
+   "stats": {
+    "pkts": 3000,
+    "accepted": 2013,
+    "runt": 18,
+    "not_ipv4": 299,
+    "bad_hdr": 86,
+    "bad_cksum": 118,
+    "fragment": 85,
+    "not_udp": 123,
+    "filtered": 258,
+    "msgs": 11882,
+    "unknown": 490,
+    "bad_len": 389,
+    "truncated": 74,
+    "malformed": 84,
+    "sva_fail": 0,
+    "cycles": 79937
+   },
+   "exp_stats": {
+    "accepted": 2013,
+    "runt": 18,
+    "not_ipv4": 299,
+    "bad_hdr": 86,
+    "bad_cksum": 118,
+    "fragment": 85,
+    "not_udp": 123,
+    "filtered": 258,
+    "msgs": 11882,
+    "unknown": 490,
+    "bad_len": 389,
+    "truncated": 74,
+    "malformed": 84,
+    "pkts": 3000
+   },
+   "errors": [],
+   "pass": true,
+   "time_s": 3.6,
+   "kinds": {
+    "good": 1594,
+    "bad_cksum": 118,
+    "ver6": 31,
+    "wrong_port": 168,
+    "truncated": 81,
+    "good_trailer": 95,
+    "wrong_ip": 90,
+    "tcp": 123,
+    "good_long": 159,
+    "ipv6": 116,
+    "runt": 86,
+    "fragment": 85,
+    "malformed_len": 84,
+    "arp": 84,
+    "bad_udp_len": 51,
+    "ihl_lt5": 35
+   },
+   "coverage": {
+    "frame kinds": [
+     16,
+     16
+    ],
+    "msg type x start lane": [
+     24,
+     24
+    ],
+    "vlan x ihl (good pkts)": [
+     22,
+     22
+    ],
+    "msg type x end lane": [
+     24,
+     24
+    ]
+   },
+   "log": "C:\\Users\\UAL-LA~1\\AppData\\Local\\Temp\\mdp_build\\clean\\xsim_s1_g10_r90.log",
+   "lat_summary": {
+    "add": "3 / 3.00 / 3",
+    "trade": "3 / 3.01 / 6",
+    "cancel": "3 / 3.07 / 5"
+   },
+   "sof_lat_summary": {
+    "add": "12 / 46.63 / 194",
+    "trade": "11 / 45.37 / 187",
+    "cancel": "10 / 45.74 / 192"
+   }
+  },
+  {
+   "label": "stress",
+   "seed": 2,
+   "gap": 30,
+   "ready": 70,
+   "pkts": 3000,
+   "beats": 69785,
+   "bytes": 547846,
+   "msgs": 11398,
+   "out_msgs": 11398,
+   "mismatches": 0,
+   "checks": 102597,
+   "cycles": 103605,
+   "sva_fail": 0,
+   "stats": {
+    "pkts": 3000,
+    "accepted": 2012,
+    "runt": 20,
+    "not_ipv4": 273,
+    "bad_hdr": 84,
+    "bad_cksum": 153,
+    "fragment": 87,
+    "not_udp": 121,
+    "filtered": 250,
+    "msgs": 11398,
+    "unknown": 479,
+    "bad_len": 372,
+    "truncated": 86,
+    "malformed": 117,
+    "sva_fail": 0,
+    "cycles": 103605
+   },
+   "exp_stats": {
+    "accepted": 2012,
+    "runt": 20,
+    "not_ipv4": 273,
+    "bad_hdr": 84,
+    "bad_cksum": 153,
+    "fragment": 87,
+    "not_udp": 121,
+    "filtered": 250,
+    "msgs": 11398,
+    "unknown": 479,
+    "bad_len": 372,
+    "truncated": 86,
+    "malformed": 117,
+    "pkts": 3000
+   },
+   "errors": [],
+   "pass": true,
+   "time_s": 3.7,
+   "kinds": {
+    "runt": 79,
+    "wrong_ip": 83,
+    "arp": 97,
+    "bad_cksum": 153,
+    "good": 1569,
+    "malformed_len": 117,
+    "bad_udp_len": 64,
+    "truncated": 95,
+    "tcp": 121,
+    "wrong_port": 167,
+    "good_trailer": 82,
+    "good_long": 149,
+    "fragment": 87,
+    "ihl_lt5": 20,
+    "ipv6": 86,
+    "ver6": 31
+   },
+   "coverage": {
+    "frame kinds": [
+     16,
+     16
+    ],
+    "msg type x start lane": [
+     24,
+     24
+    ],
+    "vlan x ihl (good pkts)": [
+     22,
+     22
+    ],
+    "msg type x end lane": [
+     24,
+     24
+    ]
+   },
+   "log": "C:\\Users\\UAL-LA~1\\AppData\\Local\\Temp\\mdp_build\\clean\\xsim_s2_g30_r70.log",
+   "lat_summary": {
+    "cancel": "3 / 3.17 / 8",
+    "trade": "3 / 3.02 / 8",
+    "add": "3 / 3.00 / 3"
+   },
+   "sof_lat_summary": {
+    "cancel": "10 / 53.28 / 240",
+    "trade": "11 / 57.26 / 257",
+    "add": "12 / 58.03 / 266"
+   }
+  },
+  {
+   "label": "stress",
+   "seed": 3,
+   "gap": 50,
+   "ready": 50,
+   "pkts": 3000,
+   "beats": 69316,
+   "bytes": 544044,
+   "msgs": 11565,
+   "out_msgs": 11565,
+   "mismatches": 0,
+   "checks": 104100,
+   "cycles": 146801,
+   "sva_fail": 0,
+   "stats": {
+    "pkts": 3000,
+    "accepted": 1980,
+    "runt": 12,
+    "not_ipv4": 300,
+    "bad_hdr": 109,
+    "bad_cksum": 135,
+    "fragment": 89,
+    "not_udp": 111,
+    "filtered": 264,
+    "msgs": 11565,
+    "unknown": 435,
+    "bad_len": 360,
+    "truncated": 74,
+    "malformed": 86,
+    "sva_fail": 0,
+    "cycles": 146801
+   },
+   "exp_stats": {
+    "accepted": 1980,
+    "runt": 12,
+    "not_ipv4": 300,
+    "bad_hdr": 109,
+    "bad_cksum": 135,
+    "fragment": 89,
+    "not_udp": 111,
+    "filtered": 264,
+    "msgs": 11565,
+    "unknown": 435,
+    "bad_len": 360,
+    "truncated": 74,
+    "malformed": 86,
+    "pkts": 3000
+   },
+   "errors": [],
+   "pass": true,
+   "time_s": 3.8,
+   "kinds": {
+    "good": 1566,
+    "wrong_port": 170,
+    "good_trailer": 96,
+    "malformed_len": 86,
+    "tcp": 111,
+    "wrong_ip": 94,
+    "arp": 112,
+    "truncated": 84,
+    "runt": 82,
+    "bad_cksum": 135,
+    "ipv6": 84,
+    "fragment": 89,
+    "good_long": 148,
+    "bad_udp_len": 67,
+    "ihl_lt5": 42,
+    "ver6": 34
+   },
+   "coverage": {
+    "frame kinds": [
+     16,
+     16
+    ],
+    "msg type x start lane": [
+     24,
+     24
+    ],
+    "vlan x ihl (good pkts)": [
+     22,
+     22
+    ],
+    "msg type x end lane": [
+     24,
+     24
+    ]
+   },
+   "log": "C:\\Users\\UAL-LA~1\\AppData\\Local\\Temp\\mdp_build\\clean\\xsim_s3_g50_r50.log",
+   "lat_summary": {
+    "trade": "3 / 3.01 / 7",
+    "add": "3 / 3.00 / 3",
+    "cancel": "3 / 3.25 / 12"
+   },
+   "sof_lat_summary": {
+    "trade": "11 / 82.50 / 387",
+    "add": "12 / 86.72 / 399",
+    "cancel": "11 / 85.80 / 360"
+   }
+  },
+  {
+   "label": "stress",
+   "seed": 4,
+   "gap": 20,
+   "ready": 80,
+   "pkts": 3000,
+   "beats": 68444,
+   "bytes": 537206,
+   "msgs": 11356,
+   "out_msgs": 11356,
+   "mismatches": 0,
+   "checks": 102219,
+   "cycles": 88144,
+   "sva_fail": 0,
+   "stats": {
+    "pkts": 3000,
+    "accepted": 2013,
+    "runt": 26,
+    "not_ipv4": 318,
+    "bad_hdr": 82,
+    "bad_cksum": 125,
+    "fragment": 91,
+    "not_udp": 117,
+    "filtered": 228,
+    "msgs": 11356,
+    "unknown": 474,
+    "bad_len": 372,
+    "truncated": 94,
+    "malformed": 95,
+    "sva_fail": 0,
+    "cycles": 88144
+   },
+   "exp_stats": {
+    "accepted": 2013,
+    "runt": 26,
+    "not_ipv4": 318,
+    "bad_hdr": 82,
+    "bad_cksum": 125,
+    "fragment": 91,
+    "not_udp": 117,
+    "filtered": 228,
+    "msgs": 11356,
+    "unknown": 474,
+    "bad_len": 372,
+    "truncated": 94,
+    "malformed": 95,
+    "pkts": 3000
+   },
+   "errors": [],
+   "pass": true,
+   "time_s": 3.6,
+   "kinds": {
+    "good": 1580,
+    "good_long": 157,
+    "fragment": 91,
+    "good_trailer": 83,
+    "bad_cksum": 125,
+    "tcp": 117,
+    "arp": 99,
+    "runt": 111,
+    "truncated": 98,
+    "wrong_port": 140,
+    "ihl_lt5": 30,
+    "bad_udp_len": 52,
+    "wrong_ip": 88,
+    "ipv6": 100,
+    "malformed_len": 95,
+    "ver6": 34
+   },
+   "coverage": {
+    "frame kinds": [
+     16,
+     16
+    ],
+    "msg type x start lane": [
+     24,
+     24
+    ],
+    "vlan x ihl (good pkts)": [
+     22,
+     22
+    ],
+    "msg type x end lane": [
+     24,
+     24
+    ]
+   },
+   "log": "C:\\Users\\UAL-LA~1\\AppData\\Local\\Temp\\mdp_build\\clean\\xsim_s4_g20_r80.log",
+   "lat_summary": {
+    "trade": "3 / 3.01 / 6",
+    "add": "3 / 3.00 / 3",
+    "cancel": "3 / 3.14 / 8"
+   },
+   "sof_lat_summary": {
+    "trade": "11 / 51.01 / 214",
+    "add": "12 / 51.14 / 208",
+    "cancel": "10 / 49.85 / 213"
+   }
+  },
+  {
+   "label": "stress",
+   "seed": 5,
+   "gap": 10,
+   "ready": 90,
+   "pkts": 3000,
+   "beats": 69391,
+   "bytes": 544809,
+   "msgs": 11605,
+   "out_msgs": 11605,
+   "mismatches": 0,
+   "checks": 104460,
+   "cycles": 78546,
+   "sva_fail": 0,
+   "stats": {
+    "pkts": 3000,
+    "accepted": 2061,
+    "runt": 16,
+    "not_ipv4": 267,
+    "bad_hdr": 80,
+    "bad_cksum": 123,
+    "fragment": 99,
+    "not_udp": 106,
+    "filtered": 248,
+    "msgs": 11605,
+    "unknown": 472,
+    "bad_len": 377,
+    "truncated": 86,
+    "malformed": 91,
+    "sva_fail": 0,
+    "cycles": 78546
+   },
+   "exp_stats": {
+    "accepted": 2061,
+    "runt": 16,
+    "not_ipv4": 267,
+    "bad_hdr": 80,
+    "bad_cksum": 123,
+    "fragment": 99,
+    "not_udp": 106,
+    "filtered": 248,
+    "msgs": 11605,
+    "unknown": 472,
+    "bad_len": 377,
+    "truncated": 86,
+    "malformed": 91,
+    "pkts": 3000
+   },
+   "errors": [],
+   "pass": true,
+   "time_s": 3.7,
+   "kinds": {
+    "malformed_len": 91,
+    "runt": 81,
+    "good": 1636,
+    "truncated": 99,
+    "bad_cksum": 123,
+    "wrong_ip": 104,
+    "ipv6": 83,
+    "wrong_port": 144,
+    "bad_udp_len": 54,
+    "good_trailer": 83,
+    "ihl_lt5": 26,
+    "tcp": 106,
+    "arp": 84,
+    "good_long": 152,
+    "fragment": 99,
+    "ver6": 35
+   },
+   "coverage": {
+    "frame kinds": [
+     16,
+     16
+    ],
+    "msg type x start lane": [
+     24,
+     24
+    ],
+    "vlan x ihl (good pkts)": [
+     22,
+     22
+    ],
+    "msg type x end lane": [
+     24,
+     24
+    ]
+   },
+   "log": "C:\\Users\\UAL-LA~1\\AppData\\Local\\Temp\\mdp_build\\clean\\xsim_s5_g10_r90.log",
+   "lat_summary": {
+    "add": "3 / 3.00 / 3",
+    "trade": "3 / 3.01 / 7",
+    "cancel": "3 / 3.08 / 7"
+   },
+   "sof_lat_summary": {
+    "add": "12 / 44.32 / 195",
+    "trade": "11 / 42.95 / 186",
+    "cancel": "10 / 42.34 / 190"
+   }
+  },
+  {
+   "label": "stress",
+   "seed": 6,
+   "gap": 30,
+   "ready": 70,
+   "pkts": 3000,
+   "beats": 68826,
+   "bytes": 540465,
+   "msgs": 11412,
+   "out_msgs": 11412,
+   "mismatches": 0,
+   "checks": 102723,
+   "cycles": 102169,
+   "sva_fail": 0,
+   "stats": {
+    "pkts": 3000,
+    "accepted": 2010,
+    "runt": 25,
+    "not_ipv4": 283,
+    "bad_hdr": 111,
+    "bad_cksum": 109,
+    "fragment": 88,
+    "not_udp": 119,
+    "filtered": 255,
+    "msgs": 11412,
+    "unknown": 520,
+    "bad_len": 364,
+    "truncated": 80,
+    "malformed": 82,
+    "sva_fail": 0,
+    "cycles": 102169
+   },
+   "exp_stats": {
+    "accepted": 2010,
+    "runt": 25,
+    "not_ipv4": 283,
+    "bad_hdr": 111,
+    "bad_cksum": 109,
+    "fragment": 88,
+    "not_udp": 119,
+    "filtered": 255,
+    "msgs": 11412,
+    "unknown": 520,
+    "bad_len": 364,
+    "truncated": 80,
+    "malformed": 82,
+    "pkts": 3000
+   },
+   "errors": [],
+   "pass": true,
+   "time_s": 3.6,
+   "kinds": {
+    "tcp": 119,
+    "truncated": 88,
+    "arp": 99,
+    "bad_cksum": 109,
+    "good": 1587,
+    "wrong_port": 166,
+    "ipv6": 86,
+    "wrong_ip": 89,
+    "good_long": 148,
+    "fragment": 88,
+    "ihl_lt5": 42,
+    "bad_udp_len": 69,
+    "runt": 93,
+    "good_trailer": 105,
+    "malformed_len": 82,
+    "ver6": 30
+   },
+   "coverage": {
+    "frame kinds": [
+     16,
+     16
+    ],
+    "msg type x start lane": [
+     24,
+     24
+    ],
+    "vlan x ihl (good pkts)": [
+     22,
+     22
+    ],
+    "msg type x end lane": [
+     24,
+     24
+    ]
+   },
+   "log": "C:\\Users\\UAL-LA~1\\AppData\\Local\\Temp\\mdp_build\\clean\\xsim_s6_g30_r70.log",
+   "lat_summary": {
+    "cancel": "3 / 3.19 / 8",
+    "add": "3 / 3.00 / 3",
+    "trade": "3 / 3.02 / 8"
+   },
+   "sof_lat_summary": {
+    "cancel": "10 / 56.35 / 248",
+    "add": "12 / 58.57 / 248",
+    "trade": "11 / 58.24 / 245"
+   }
+  },
+  {
+   "label": "stress",
+   "seed": 7,
+   "gap": 50,
+   "ready": 50,
+   "pkts": 3000,
+   "beats": 69758,
+   "bytes": 547595,
+   "msgs": 11746,
+   "out_msgs": 11746,
+   "mismatches": 0,
+   "checks": 105729,
+   "cycles": 147987,
+   "sva_fail": 0,
+   "stats": {
+    "pkts": 3000,
+    "accepted": 2039,
+    "runt": 26,
+    "not_ipv4": 287,
+    "bad_hdr": 99,
+    "bad_cksum": 104,
+    "fragment": 101,
+    "not_udp": 127,
+    "filtered": 217,
+    "msgs": 11746,
+    "unknown": 508,
+    "bad_len": 363,
+    "truncated": 83,
+    "malformed": 114,
+    "sva_fail": 0,
+    "cycles": 147987
+   },
+   "exp_stats": {
+    "accepted": 2039,
+    "runt": 26,
+    "not_ipv4": 287,
+    "bad_hdr": 99,
+    "bad_cksum": 104,
+    "fragment": 101,
+    "not_udp": 127,
+    "filtered": 217,
+    "msgs": 11746,
+    "unknown": 508,
+    "bad_len": 363,
+    "truncated": 83,
+    "malformed": 114,
+    "pkts": 3000
+   },
+   "errors": [],
+   "pass": true,
+   "time_s": 3.9,
+   "kinds": {
+    "good": 1586,
+    "wrong_port": 144,
+    "good_long": 155,
+    "ihl_lt5": 35,
+    "malformed_len": 114,
+    "runt": 97,
+    "fragment": 101,
+    "tcp": 127,
+    "wrong_ip": 73,
+    "bad_udp_len": 64,
+    "good_trailer": 99,
+    "ipv6": 88,
+    "arp": 99,
+    "ver6": 29,
+    "truncated": 85,
+    "bad_cksum": 104
+   },
+   "coverage": {
+    "frame kinds": [
+     16,
+     16
+    ],
+    "msg type x start lane": [
+     24,
+     24
+    ],
+    "vlan x ihl (good pkts)": [
+     22,
+     22
+    ],
+    "msg type x end lane": [
+     24,
+     24
+    ]
+   },
+   "log": "C:\\Users\\UAL-LA~1\\AppData\\Local\\Temp\\mdp_build\\clean\\xsim_s7_g50_r50.log",
+   "lat_summary": {
+    "add": "3 / 3.00 / 3",
+    "cancel": "3 / 3.23 / 11",
+    "trade": "3 / 3.03 / 12"
+   },
+   "sof_lat_summary": {
+    "add": "12 / 84.85 / 391",
+    "cancel": "10 / 80.77 / 386",
+    "trade": "11 / 82.89 / 363"
+   }
+  },
+  {
+   "label": "stress",
+   "seed": 8,
+   "gap": 20,
+   "ready": 80,
+   "pkts": 3000,
+   "beats": 69187,
+   "bytes": 542935,
+   "msgs": 11627,
+   "out_msgs": 11627,
+   "mismatches": 0,
+   "checks": 104658,
+   "cycles": 89122,
+   "sva_fail": 0,
+   "stats": {
+    "pkts": 3000,
+    "accepted": 2047,
+    "runt": 18,
+    "not_ipv4": 276,
+    "bad_hdr": 94,
+    "bad_cksum": 120,
+    "fragment": 90,
+    "not_udp": 99,
+    "filtered": 256,
+    "msgs": 11627,
+    "unknown": 491,
+    "bad_len": 366,
+    "truncated": 83,
+    "malformed": 64,
+    "sva_fail": 0,
+    "cycles": 89122
+   },
+   "exp_stats": {
+    "accepted": 2047,
+    "runt": 18,
+    "not_ipv4": 276,
+    "bad_hdr": 94,
+    "bad_cksum": 120,
+    "fragment": 90,
+    "not_udp": 99,
+    "filtered": 256,
+    "msgs": 11627,
+    "unknown": 491,
+    "bad_len": 366,
+    "truncated": 83,
+    "malformed": 64,
+    "pkts": 3000
+   },
+   "errors": [],
+   "pass": true,
+   "time_s": 3.7,
+   "kinds": {
+    "good": 1633,
+    "bad_cksum": 120,
+    "fragment": 90,
+    "wrong_port": 157,
+    "truncated": 95,
+    "good_long": 148,
+    "ipv6": 89,
+    "runt": 81,
+    "wrong_ip": 99,
+    "malformed_len": 64,
+    "good_trailer": 107,
+    "ver6": 26,
+    "tcp": 99,
+    "arp": 98,
+    "bad_udp_len": 60,
+    "ihl_lt5": 34
+   },
+   "coverage": {
+    "frame kinds": [
+     16,
+     16
+    ],
+    "msg type x start lane": [
+     24,
+     24
+    ],
+    "vlan x ihl (good pkts)": [
+     22,
+     22
+    ],
+    "msg type x end lane": [
+     24,
+     24
+    ]
+   },
+   "log": "C:\\Users\\UAL-LA~1\\AppData\\Local\\Temp\\mdp_build\\clean\\xsim_s8_g20_r80.log",
+   "lat_summary": {
+    "trade": "3 / 3.01 / 6",
+    "add": "3 / 3.00 / 3",
+    "cancel": "3 / 3.13 / 7"
+   },
+   "sof_lat_summary": {
+    "trade": "11 / 50.95 / 222",
+    "add": "12 / 50.50 / 219",
+    "cancel": "10 / 48.99 / 214"
+   }
+  }
+ ],
+ "mutants": {
+  "BUG_VLAN_IGNORED": {
+   "desc": "802.1Q tag not recognised (IP header assumed at byte 14)",
+   "runs": [
+    {
+     "seed": 100,
+     "gap": 0,
+     "ready": 100,
+     "label": "line-rate",
+     "errors": [
+      "msg 6 (frame 1): fields ['type', 'seq', 'order_id', 'qty', 'match_id'] exp ['0x58', '0x6400001', '0xd6ddd9df7f1305a', '0x9bee0', '0x0'] got ['0x45', '0x6400004', '0x69a81137d40f46a4', '0x13d17', '0xfff569c2ee2b78e4']",
+      "msg 7 (frame 1): fields ['type', 'seq', 'order_id', 'qty', 'match_id'] exp ['0x58', '0x6400001', '0x81d228e1edb03041', '0xb6c50', '0x0'] got ['0x45', '0x6400004', '0xd949142c6699dff4', '0x42ae6', '0xb5eea8edd77ac4fa']",
+      "msg 8 (frame 1): fields ['type', 'seq', 'order_id', 'side', 'qty', 'price', 'symbol'] exp ['0x58', '0x6400001', '0xae8b4cca8736c105', '0x0', '0x57e07', '0x0', '0x0'] got ['0x41', '0x6400004', '0x63fa921d0c1f1c4f', '0x53', '0xb9e', '0xcbe42624', '0x4f52425820202020']",
+      "msg 9 (frame 1): fields ['seq', 'order_id', 'qty', 'match_id'] exp ['0x6400001', '0x7bcad7c4ff9a1b80', '0x66d83', '0xfdb82bcc2f1c53e'] got ['0x6400004', '0xd299b5fdfdff95ac', '0x8ef47', '0x3b62e54b4b6587d8']",
+      "msg 10 (frame 1): fields ['type', 'seq', 'idx', 'order_id', 'qty', 'match_id'] exp ['0x45', '0x6400001', '0x4', '0x6f38a9c7a6c9253a', '0x40a60', '0xd8ed67933d6350f0'] got ['0x58', '0x6400008', '0x0', '0x1b3158ca7b0a2baa', '0xb0650', '0x0']",
+      "message count 4170 != expected 5495",
+      "counter accepted: rtl 741 != model 991",
+      "counter not_ipv4: rtl 494 != model 159",
+      "counter bad_hdr: rtl 28 != model 39",
+      "counter bad_cksum: rtl 33 != model 51",
+      "counter fragment: rtl 40 != model 48",
+      "counter not_udp: rtl 49 != model 68",
+      "counter filtered: rtl 101 != model 130",
+      "counter msgs: rtl 4170 != model 5495",
+      "counter unknown: rtl 158 != model 201",
+      "counter bad_len: rtl 136 != model 190",
+      "counter truncated: rtl 37 != model 44",
+      "counter malformed: rtl 31 != model 43"
+     ],
+     "pass": false,
+     "mismatches": 4164,
+     "sva_fail": 0
+    },
+    {
+     "seed": 1,
+     "gap": 30,
+     "ready": 70,
+     "label": "stress",
+     "errors": [
+      "msg 26 (frame 10): fields ['seq', 'order_id', 'qty', 'price', 'symbol'] exp ['0x10000a', '0x72a9b8a4c0d76560', '0xa6ea3', '0xf0d3fa5d', '0x4c554d4e20202020'] got ['0x10000b', '0x943863a59c842b6a', '0x3ebec', '0x5373b77', '0x5155425420202020']",
+      "msg 27 (frame 11): fields ['idx', 'order_id', 'qty', 'price', 'symbol'] exp ['0x0', '0x943863a59c842b6a', '0x3ebec', '0x5373b77', '0x5155425420202020'] got ['0x1', '0x8d1bc13a449fd49b', '0xbaaae', '0x581f256', '0x5a45544120202020']",
+      "msg 28 (frame 11): fields ['idx', 'order_id', 'side', 'qty', 'price', 'symbol'] exp ['0x1', '0x8d1bc13a449fd49b', '0x42', '0xbaaae', '0x581f256', '0x5a45544120202020'] got ['0x2', '0x5bf3f74dcacc9ec8', '0x53', '0x78059', '0x19d6d73c', '0x4e4f564120202020']",
+      "msg 29 (frame 11): fields ['type', 'idx', 'order_id', 'side', 'qty', 'price', 'symbol', 'match_id'] exp ['0x41', '0x2', '0x5bf3f74dcacc9ec8', '0x53', '0x78059', '0x19d6d73c', '0x4e4f564120202020', '0x0'] got ['0x45', '0x3', '0x825f854213bd488e', '0x0', '0xf300a', '0x0', '0x0', '0x2c599859aa4da822']",
+      "msg 30 (frame 11): fields ['type', 'seq', 'idx', 'order_id', 'side', 'qty', 'price', 'symbol', 'match_id'] exp ['0x45', '0x10000b', '0x3', '0x825f854213bd488e', '0x0', '0xf300a', '0x0', '0x0', '0x2c599859aa4da822'] got ['0x41', '0x10000d', '0x0', '0x16d8e80e9cc930d3', '0x42', '0x7c6a5', '0x2d75c25e', '0x41434d4520202020', '0x0']",
+      "message count 4533 != expected 5814",
+      "counter accepted: rtl 764 != model 1016",
+      "counter not_ipv4: rtl 472 != model 132",
+      "counter bad_hdr: rtl 34 != model 40",
+      "counter bad_cksum: rtl 37 != model 51",
+      "counter fragment: rtl 34 != model 46",
+      "counter not_udp: rtl 52 != model 66",
+      "counter filtered: rtl 97 != model 139",
+      "counter msgs: rtl 4533 != model 5814",
+      "counter unknown: rtl 196 != model 257",
+      "counter bad_len: rtl 149 != model 186",
+      "counter truncated: rtl 30 != model 40",
+      "counter malformed: rtl 34 != model 42"
+     ],
+     "pass": false,
+     "mismatches": 4507,
+     "sva_fail": 0
+    }
+   ],
+   "caught": true,
+   "caught_all_runs": true
+  },
+  "BUG_IHL_FIXED": {
+   "desc": "IPv4 options ignored when locating the UDP header (IHL taken as 5)",
+   "runs": [
+    {
+     "seed": 100,
+     "gap": 0,
+     "ready": 100,
+     "label": "line-rate",
+     "errors": [
+      "msg 0 (frame 0): fields ['type', 'seq', 'order_id', 'side', 'qty', 'price', 'symbol'] exp ['0x41', '0x6400000', '0x1484f4071f0e4b4a', '0x53', '0x436f5', '0xa8a82a08', '0x41434d4520202020'] got ['0x58', '0x6400003', '0x8a6019c1096f6a3c', '0x0', '0x6d23d', '0x0', '0x0']",
+      "msg 1 (frame 0): fields ['seq', 'idx', 'order_id', 'qty', 'match_id'] exp ['0x6400000', '0x1', '0x3acdf61655d98c6e', '0x4f354', '0xc49cd65bd6c2703c'] got ['0x6400004', '0x0', '0x69a81137d40f46a4', '0x13d17', '0xfff569c2ee2b78e4']",
+      "msg 2 (frame 0): fields ['seq', 'idx', 'order_id', 'qty', 'match_id'] exp ['0x6400000', '0x2', '0x3047c198240d84d6', '0xe4922', '0x5ebc64cb58d548aa'] got ['0x6400004', '0x1', '0xd949142c6699dff4', '0x42ae6', '0xb5eea8edd77ac4fa']",
+      "msg 3 (frame 0): fields ['type', 'seq', 'idx', 'order_id', 'side', 'qty', 'price', 'symbol', 'match_id'] exp ['0x45', '0x6400000', '0x3', '0x672f666d35f9377f', '0x0', '0x760b4', '0x0', '0x0', '0x469970498e2eac2a'] got ['0x41', '0x6400004', '0x2', '0x63fa921d0c1f1c4f', '0x53', '0xb9e', '0xcbe42624', '0x4f52425820202020', '0x0']",
+      "msg 4 (frame 0): fields ['seq', 'idx', 'order_id', 'qty', 'match_id'] exp ['0x6400000', '0x4', '0xdb427e4829116759', '0xa606f', '0x1fc493caa371db42'] got ['0x6400004', '0x3', '0xd299b5fdfdff95ac', '0x8ef47', '0x3b62e54b4b6587d8']",
+      "message count 3885 != expected 5495",
+      "counter accepted: rtl 694 != model 991",
+      "counter bad_hdr: rtl 356 != model 39",
+      "counter filtered: rtl 110 != model 130",
+      "counter msgs: rtl 3885 != model 5495",
+      "counter unknown: rtl 138 != model 201",
+      "counter bad_len: rtl 143 != model 190",
+      "counter truncated: rtl 27 != model 44",
+      "counter malformed: rtl 27 != model 43"
+     ],
+     "pass": false,
+     "mismatches": 3885,
+     "sva_fail": 0
+    },
+    {
+     "seed": 1,
+     "gap": 30,
+     "ready": 70,
+     "label": "stress",
+     "errors": [
+      "msg 0 (frame 0): fields ['seq', 'order_id', 'side', 'qty', 'price'] exp ['0x100000', '0x18072e8c35bf992d', '0x53', '0x741d', '0x6ec9d287'] got ['0x100003', '0x1d3b993f79490eab', '0x42', '0x4fdf9', '0x57e54acd']",
+      "msg 1 (frame 0): fields ['type', 'seq', 'order_id', 'side', 'qty', 'price', 'symbol', 'match_id'] exp ['0x45', '0x100000', '0x7204e52db2221a58', '0x0', '0x442e4', '0x0', '0x0', '0xcd447e35b8b6d8fe'] got ['0x41', '0x100003', '0x40e2a20a1bd7ce73', '0x42', '0x9b0bd', '0xd12982e5', '0x4b49544520202020', '0x0']",
+      "msg 2 (frame 0): fields ['type', 'seq', 'order_id', 'side', 'qty', 'price', 'symbol', 'match_id'] exp ['0x45', '0x100000', '0x51431193e6c3f339', '0x0', '0x7d4c', '0x0', '0x0', '0x6839eb905b6e6e3'] got ['0x41', '0x100003', '0x257e845465b675cd', '0x42', '0xb805a', '0x721754f0', '0x4e4f564120202020', '0x0']",
+      "msg 3 (frame 0): fields ['type', 'seq', 'order_id', 'side', 'qty', 'price', 'symbol'] exp ['0x41', '0x100000', '0x619699cfe1988ad9', '0x42', '0x6c0fe', '0x8712b8bd', '0x41434d4520202020'] got ['0x58', '0x100003', '0xd50e00978b7199cd', '0x0', '0x38794', '0x0', '0x0']",
+      "msg 4 (frame 0): fields ['seq', 'idx', 'order_id', 'side', 'qty', 'price', 'symbol'] exp ['0x100000', '0x4', '0x8d88348a7eed8d14', '0x42', '0x587fe', '0xad45f23e', '0x5155425420202020'] got ['0x100006', '0x0', '0xdb87872d336b1a45', '0x53', '0xcfa6d', '0x56cef8ed', '0x4e4f564120202020']",
+      "message count 3668 != expected 5814",
+      "counter accepted: rtl 693 != model 1016",
+      "counter bad_hdr: rtl 383 != model 40",
+      "counter filtered: rtl 119 != model 139",
+      "counter msgs: rtl 3668 != model 5814",
+      "counter unknown: rtl 152 != model 257",
+      "counter bad_len: rtl 125 != model 186",
+      "counter truncated: rtl 25 != model 40",
+      "counter malformed: rtl 27 != model 42"
+     ],
+     "pass": false,
+     "mismatches": 3668,
+     "sva_fail": 0
+    }
+   ],
+   "caught": true,
+   "caught_all_runs": true
+  },
+  "BUG_NO_CKSUM": {
+   "desc": "IPv4 header checksum not checked",
+   "runs": [
+    {
+     "seed": 100,
+     "gap": 0,
+     "ready": 100,
+     "label": "line-rate",
+     "errors": [
+      "msg 293 (frame 78): fields ['seq', 'idx', 'order_id', 'qty'] exp ['0x640004e', '0x0', '0x64b9a870e837838d', '0xdce51'] got ['0x640004b', '0x1', '0xef88bd7d6620c28f', '0x877aa']",
+      "msg 294 (frame 78): fields ['type', 'seq', 'idx', 'order_id', 'side', 'qty', 'price', 'symbol'] exp ['0x41', '0x640004e', '0x1', '0x7f72a1e00e1e9d23', '0x42', '0xa97f8', '0x5f21c9ba', '0x5a45544120202020'] got ['0x58', '0x640004b', '0x2', '0x79f202f0543c6363', '0x0', '0x7244e', '0x0', '0x0']",
+      "msg 295 (frame 78): fields ['type', 'seq', 'idx', 'order_id', 'side', 'qty', 'price', 'symbol', 'match_id'] exp ['0x41', '0x640004e', '0x2', '0x706cab1bde6875b2', '0x42', '0xe21ea', '0x9ba63584', '0x41434d4520202020', '0x0'] got ['0x45', '0x640004b', '0x3', '0xdf5396796fe7a532', '0x0', '0x59baa', '0x0', '0x0', '0x547cb04f146868c9']",
+      "msg 296 (frame 80): fields ['seq', 'idx', 'order_id', 'side', 'qty', 'price', 'symbol'] exp ['0x6400050', '0x0', '0xd8f754e62284045', '0x53', '0x7e6f1', '0x152ec0b3', '0x5a45544120202020'] got ['0x640004b', '0x4', '0x80e03850f5b5dfd6', '0x42', '0xe7c82', '0x8cae1f16', '0x4c554d4e20202020']",
+      "msg 297 (frame 80): fields ['type', 'seq', 'idx', 'order_id', 'qty', 'match_id'] exp ['0x58', '0x6400050', '0x1', '0x75901364329cf1d2', '0xa305a', '0x0'] got ['0x45', '0x640004d', '0x0', '0xe441c1529c5e5267', '0x1c871', '0x45c1481d8a27c9f6']",
+      "message count 5685 != expected 5495",
+      "counter accepted: rtl 1042 != model 991",
+      "counter bad_cksum: rtl 0 != model 51",
+      "counter msgs: rtl 5685 != model 5495",
+      "counter unknown: rtl 210 != model 201",
+      "counter bad_len: rtl 197 != model 190"
+     ],
+     "pass": false,
+     "mismatches": 5202,
+     "sva_fail": 0
+    },
+    {
+     "seed": 1,
+     "gap": 30,
+     "ready": 70,
+     "label": "stress",
+     "errors": [
+      "msg 7 (frame 2): fields ['type', 'seq', 'order_id', 'side', 'qty', 'price', 'symbol'] exp ['0x41', '0x100002', '0xe5e18baf320cd57', '0x53', '0xdeb90', '0x91eb79fb', '0x4c554d4e20202020'] got ['0x58', '0x100001', '0x48beab134da98f1d', '0x0', '0x966bb', '0x0', '0x0']",
+      "msg 8 (frame 2): fields ['type', 'seq', 'order_id', 'side', 'qty', 'price', 'symbol', 'match_id'] exp ['0x45', '0x100002', '0x7c240d4969d495dd', '0x0', '0xd037d', '0x0', '0x0', '0x6a17b9af5b569643'] got ['0x41', '0x100001', '0x815a47c5f0dfb4a5', '0x53', '0x96c8e', '0x7af027bd', '0x41434d4520202020', '0x0']",
+      "msg 9 (frame 2): fields ['type', 'seq', 'order_id', 'qty', 'match_id'] exp ['0x58', '0x100002', '0xc9546b439f9d0129', '0x9cc9b', '0x0'] got ['0x45', '0x100001', '0xaa2ca1af6a107b75', '0x2c4a4', '0x8c7e134f5dfbd3d1']",
+      "msg 10 (frame 2): fields ['type', 'seq', 'order_id', 'qty', 'match_id'] exp ['0x58', '0x100002', '0x3ac7652ccdf84404', '0xa2a7b', '0x0'] got ['0x45', '0x100001', '0x5fec898fbcfbb050', '0x1622c', '0xa9ec0806705fca16']",
+      "msg 11 (frame 2): fields ['type', 'seq', 'order_id', 'qty', 'match_id'] exp ['0x58', '0x100002', '0x1773308cdc6b13ab', '0xcc668', '0x0'] got ['0x45', '0x100001', '0xd707107e855c3844', '0x64ac6', '0x7d5c8dfc5eda92d8']",
+      "message count 6011 != expected 5814",
+      "counter accepted: rtl 1067 != model 1016",
+      "counter bad_cksum: rtl 0 != model 51",
+      "counter msgs: rtl 6011 != model 5814",
+      "counter unknown: rtl 268 != model 257",
+      "counter bad_len: rtl 194 != model 186"
+     ],
+     "pass": false,
+     "mismatches": 5807,
+     "sva_fail": 0
+    }
+   ],
+   "caught": true,
+   "caught_all_runs": true
+  },
+  "BUG_FRAG_ACCEPT": {
+   "desc": "IP fragments accepted",
+   "runs": [
+    {
+     "seed": 100,
+     "gap": 0,
+     "ready": 100,
+     "label": "line-rate",
+     "errors": [
+      "msg 65 (frame 26): fields ['type', 'seq', 'order_id', 'side', 'qty', 'price', 'symbol', 'match_id'] exp ['0x41', '0x640001a', '0xa447d1bc3e76f374', '0x42', '0x5039', '0x3170a6ff', '0x4c554d4e20202020', '0x0'] got ['0x45', '0x6400016', '0x425750b10a0d1635', '0x0', '0xc25e8', '0x0', '0x0', '0x97dbc5505a476ccb']",
+      "msg 66 (frame 26): fields ['seq', 'order_id', 'side', 'qty', 'price', 'symbol'] exp ['0x640001a', '0xbe98f34c0dac78c3', '0x53', '0x2f327', '0x7816cf9d', '0x564f4c5420202020'] got ['0x6400016', '0x508b353a09704758', '0x42', '0x7b4e5', '0x91d395c9', '0x41434d4520202020']",
+      "msg 67 (frame 27): fields ['seq', 'idx', 'order_id', 'side', 'qty', 'price', 'symbol'] exp ['0x640001b', '0x0', '0xe503ca383ef0758f', '0x53', '0x2a614', '0xdca5752f', '0x41434d4520202020'] got ['0x6400016', '0x2', '0x71cbc3f8adfe403d', '0x42', '0xa0c68', '0x327c4a14', '0x4b49544520202020']",
+      "msg 68 (frame 27): fields ['type', 'seq', 'idx', 'order_id', 'qty', 'match_id'] exp ['0x45', '0x640001b', '0x1', '0x7967cd2636b328b3', '0xe18a6', '0xd8a56c5b68d054c9'] got ['0x58', '0x6400016', '0x3', '0xd7b9ce374832bded', '0xf09dc', '0x0']",
+      "msg 69 (frame 27): fields ['seq', 'idx', 'order_id', 'side', 'qty', 'price', 'symbol'] exp ['0x640001b', '0x2', '0xc768e3de8d78b18a', '0x42', '0x98580', '0x39f8629b', '0x5a45544120202020'] got ['0x6400016', '0x4', '0x9abcfda2d4003f3e', '0x53', '0xd01d0', '0x84b594', '0x5155425420202020']",
+      "message count 5699 != expected 5495",
+      "counter accepted: rtl 1039 != model 991",
+      "counter fragment: rtl 0 != model 48",
+      "counter msgs: rtl 5699 != model 5495",
+      "counter unknown: rtl 215 != model 201",
+      "counter bad_len: rtl 193 != model 190"
+     ],
+     "pass": false,
+     "mismatches": 5430,
+     "sva_fail": 0
+    },
+    {
+     "seed": 1,
+     "gap": 30,
+     "ready": 70,
+     "label": "stress",
+     "errors": [
+      "msg 126 (frame 33): fields ['seq', 'order_id', 'side', 'qty', 'price', 'symbol'] exp ['0x100021', '0x84774c41ec5643f2', '0x42', '0xd05b5', '0xb99e0db8', '0x4f52425820202020'] got ['0x10001e', '0xa2f1cfc988e154aa', '0x53', '0x80681', '0x8dc7238f', '0x4b49544520202020']",
+      "msg 127 (frame 33): fields ['seq', 'idx', 'order_id', 'side', 'qty', 'price', 'symbol'] exp ['0x100021', '0x2', '0x6bd33a6ba960b700', '0x53', '0x45a08', '0x1904f4ce', '0x564f4c5420202020'] got ['0x10001e', '0x1', '0xcef1bdf6639b57dd', '0x42', '0x7ed23', '0x5c285d6e', '0x4f52425820202020']",
+      "msg 128 (frame 35): fields ['type', 'seq', 'idx', 'order_id', 'side', 'qty', 'price', 'symbol'] exp ['0x58', '0x100023', '0x0', '0x3c1f3adf43476c2a', '0x0', '0x35e8b', '0x0', '0x0'] got ['0x41', '0x10001e', '0x2', '0xd847a872478c8b5f', '0x42', '0xc7d2e', '0xbb254e84', '0x5a45544120202020']",
+      "msg 129 (frame 37): fields ['seq', 'idx', 'order_id', 'qty', 'match_id'] exp ['0x100025', '0x0', '0x789eeb589a8d9457', '0x2a562', '0x44ad2c4bd5032625'] got ['0x10001e', '0x3', '0x41485039422afd57', '0x40951', '0x625f0520596f3d85']",
+      "msg 130 (frame 37): fields ['type', 'seq', 'idx', 'order_id', 'side', 'qty', 'price', 'symbol'] exp ['0x58', '0x100025', '0x1', '0xc3d3561f903e07b5', '0x0', '0xce42a', '0x0', '0x0'] got ['0x41', '0x10001e', '0x4', '0xf42fe1b42626fb92', '0x42', '0x40b29', '0x324e10e7', '0x5155425420202020']",
+      "message count 5975 != expected 5814",
+      "counter accepted: rtl 1062 != model 1016",
+      "counter fragment: rtl 0 != model 46",
+      "counter msgs: rtl 5975 != model 5814",
+      "counter unknown: rtl 268 != model 257",
+      "counter bad_len: rtl 192 != model 186"
+     ],
+     "pass": false,
+     "mismatches": 5688,
+     "sva_fail": 0
+    }
+   ],
+   "caught": true,
+   "caught_all_runs": true
+  },
+  "BUG_PADDING": {
+   "desc": "UDP length ignored: Ethernet padding/trailer parsed as messages",
+   "runs": [
+    {
+     "seed": 100,
+     "gap": 0,
+     "ready": 100,
+     "label": "line-rate",
+     "errors": [
+      "counter truncated: rtl 46 != model 44",
+      "counter malformed: rtl 142 != model 43"
+     ],
+     "pass": false,
+     "mismatches": 0,
+     "sva_fail": 0
+    },
+    {
+     "seed": 1,
+     "gap": 30,
+     "ready": 70,
+     "label": "stress",
+     "errors": [
+      "counter truncated: rtl 44 != model 40",
+      "counter malformed: rtl 156 != model 42"
+     ],
+     "pass": false,
+     "mismatches": 0,
+     "sva_fail": 0
+    }
+   ],
+   "caught": true,
+   "caught_all_runs": true
+  },
+  "BUG_STRADDLE": {
+   "desc": "off-by-one merging a message that straddles two beats",
+   "runs": [
+    {
+     "seed": 100,
+     "gap": 0,
+     "ready": 100,
+     "label": "line-rate",
+     "errors": [
+      "msg 0 (frame 0): fields ['seq', 'order_id', 'qty', 'symbol'] exp ['0x6400000', '0x1484f4071f0e4b4a', '0x436f5', '0x41434d4520202020'] got ['0x6406700', '0x1400f4071f0e4b4a', '0x840436f5', '0x41434d4500202020']",
+      "msg 1 (frame 0): fields ['seq', 'order_id', 'match_id'] exp ['0x6400000', '0x3acdf61655d98c6e', '0xc49cd65bd6c2703c'] got ['0x6406700', '0x3acdf61655008c6e', '0xc4d9d65bd6c2703c']",
+      "msg 2 (frame 0): fields ['seq', 'idx', 'order_id', 'qty', 'match_id'] exp ['0x6400000', '0x2', '0x3047c198240d84d6', '0xe4922', '0x5ebc64cb58d548aa'] got ['0x6406700', '0x4', '0x49427e4829116759', '0xdb0a606f', '0x1fc493ca0071db42']",
+      "msg 3 (frame 0): fields ['type', 'seq', 'idx', 'order_id', 'qty', 'match_id'] exp ['0x45', '0x6400000', '0x3', '0x672f666d35f9377f', '0x760b4', '0x469970498e2eac2a'] got ['0x58', '0x6406700', '0x5', '0xc6a3244425c9686f', '0x49fbd', '0x0']",
+      "msg 4 (frame 0): fields ['type', 'seq', 'idx', 'order_id', 'qty', 'match_id'] exp ['0x45', '0x6400000', '0x4', '0xdb427e4829116759', '0xa606f', '0x1fc493caa371db42'] got ['0x58', '0x6406701', '0x0', '0xd00dd9df7f1305a', '0x6dbee0', '0x0']",
+      "message count 4111 != expected 5495",
+      "counter msgs: rtl 4111 != model 5495",
+      "counter unknown: rtl 790 != model 201",
+      "counter bad_len: rtl 985 != model 190"
+     ],
+     "pass": false,
+     "mismatches": 4111,
+     "sva_fail": 0
+    },
+    {
+     "seed": 1,
+     "gap": 30,
+     "ready": 70,
+     "label": "stress",
+     "errors": [
+      "msg 0 (frame 0): fields ['seq', 'order_id', 'qty', 'symbol'] exp ['0x100000', '0x18072e8c35bf992d', '0x741d', '0x4b49544520202020'] got ['0x106700', '0x18002e8c35bf992d', '0x700741d', '0x4b49544500202020']",
+      "msg 1 (frame 0): fields ['seq', 'order_id', 'match_id'] exp ['0x100000', '0x7204e52db2221a58', '0xcd447e35b8b6d8fe'] got ['0x106700', '0x7204e52db2001a58', '0xcd227e35b8b6d8fe']",
+      "msg 2 (frame 0): fields ['type', 'seq', 'idx', 'order_id', 'side', 'qty', 'price', 'symbol', 'match_id'] exp ['0x45', '0x100000', '0x2', '0x51431193e6c3f339', '0x0', '0x7d4c', '0x0', '0x0', '0x6839eb905b6e6e3'] got ['0x41', '0x106700', '0x4', '0x8d8834b87eed8d14', '0x42', '0x58afe', '0xad45f23e', '0x5155425420208720', '0x0']",
+      "msg 3 (frame 0): fields ['type', 'seq', 'idx', 'order_id', 'side', 'qty', 'price', 'symbol'] exp ['0x41', '0x100000', '0x3', '0x619699cfe1988ad9', '0x42', '0x6c0fe', '0x8712b8bd', '0x41434d4520202020'] got ['0x58', '0x106700', '0x6', '0x1ef2a48d4be03db0', '0x0', '0xbe3f0', '0x0', '0x0']",
+      "msg 4 (frame 0): fields ['seq', 'idx', 'order_id', 'side', 'qty', 'price', 'symbol'] exp ['0x100000', '0x4', '0x8d88348a7eed8d14', '0x42', '0x587fe', '0xad45f23e', '0x5155425420202020'] got ['0x106702', '0x0', '0xe0018baf320cd57', '0x53', '0x5e0deb90', '0x91eb79fb', '0x4c554d4e00202020']",
+      "message count 4387 != expected 5814",
+      "counter msgs: rtl 4387 != model 5814",
+      "counter unknown: rtl 888 != model 257",
+      "counter bad_len: rtl 982 != model 186"
+     ],
+     "pass": false,
+     "mismatches": 4387,
+     "sva_fail": 0
+    }
+   ],
+   "caught": true,
+   "caught_all_runs": true
+  },
+  "BUG_NEXT_LEN": {
+   "desc": "bad length of a message starting mid-beat not detected",
+   "runs": [
+    {
+     "seed": 100,
+     "gap": 0,
+     "ready": 100,
+     "label": "line-rate",
+     "errors": [
+      "counter unknown: rtl 204 != model 201",
+      "counter bad_len: rtl 197 != model 190",
+      "counter truncated: rtl 63 != model 44",
+      "counter malformed: rtl 24 != model 43"
+     ],
+     "pass": false,
+     "mismatches": 0,
+     "sva_fail": 0
+    },
+    {
+     "seed": 1,
+     "gap": 30,
+     "ready": 70,
+     "label": "stress",
+     "errors": [
+      "counter unknown: rtl 259 != model 257",
+      "counter bad_len: rtl 195 != model 186",
+      "counter truncated: rtl 60 != model 40",
+      "counter malformed: rtl 22 != model 42"
+     ],
+     "pass": false,
+     "mismatches": 0,
+     "sva_fail": 0
+    }
+   ],
+   "caught": true,
+   "caught_all_runs": true
+  },
+  "BUG_BACKPRESSURE": {
+   "desc": "m_ready ignored: output overwritten under back-pressure",
+   "runs": [
+    {
+     "seed": 100,
+     "gap": 0,
+     "ready": 100,
+     "label": "line-rate",
+     "errors": [],
+     "pass": true,
+     "mismatches": 0,
+     "sva_fail": 0
+    },
+    {
+     "seed": 1,
+     "gap": 30,
+     "ready": 70,
+     "label": "stress",
+     "errors": [
+      "msg 6 (frame 0): fields ['type', 'seq', 'idx', 'order_id', 'side', 'qty', 'price', 'symbol'] exp ['0x58', '0x100000', '0x6', '0x1ef2a4f04be03db0', '0x0', '0xbe3ee', '0x0', '0x0'] got ['0x41', '0x100002', '0x0', '0xe5e18baf320cd57', '0x53', '0xdeb90', '0x91eb79fb', '0x4c554d4e20202020']",
+      "msg 7 (frame 2): fields ['type', 'idx', 'order_id', 'side', 'qty', 'price', 'symbol', 'match_id'] exp ['0x41', '0x0', '0xe5e18baf320cd57', '0x53', '0xdeb90', '0x91eb79fb', '0x4c554d4e20202020', '0x0'] got ['0x45', '0x1', '0x7c240d4969d495dd', '0x0', '0xd037d', '0x0', '0x0', '0x6a17b9af5b569643']",
+      "msg 8 (frame 2): fields ['type', 'idx', 'order_id', 'qty', 'match_id'] exp ['0x45', '0x1', '0x7c240d4969d495dd', '0xd037d', '0x6a17b9af5b569643'] got ['0x58', '0x2', '0xc9546b439f9d0129', '0x9cc9b', '0x0']",
+      "msg 9 (frame 2): fields ['idx', 'order_id', 'qty'] exp ['0x2', '0xc9546b439f9d0129', '0x9cc9b'] got ['0x3', '0x3ac7652ccdf84404', '0xa2a7b']",
+      "msg 10 (frame 2): fields ['idx', 'order_id', 'qty'] exp ['0x3', '0x3ac7652ccdf84404', '0xa2a7b'] got ['0x4', '0x1773308cdc6b13ab', '0xcc668']",
+      "message count 4008 != expected 5814",
+      "3612 SVA failures"
+     ],
+     "pass": false,
+     "mismatches": 4002,
+     "sva_fail": 3612
+    }
+   ],
+   "caught": true,
+   "caught_all_runs": false
+  }
+ },
+ "config": {
+  "seeds": 8,
+  "pkts": 3000,
+  "mutate": true,
+  "mutant_seeds": 2,
+  "mutant_pkts": 1500,
+  "only_mutants": false
+ }
+}

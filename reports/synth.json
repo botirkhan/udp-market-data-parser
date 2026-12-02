@@ -1,0 +1,44 @@
+[
+ {
+  "period_ns": 6.4,
+  "target_mhz": 156.25,
+  "wns_ns": 0.086,
+  "met": true,
+  "fmax_mhz": 158.4,
+  "luts": 1084,
+  "ffs": 1538,
+  "logic_levels": 7,
+  "startpoint": "mbuf_reg[2][7]/C",
+  "endpoint": "m_match_id_reg[1]/R",
+  "dsps": 0,
+  "bram": 0
+ },
+ {
+  "period_ns": 5.5,
+  "target_mhz": 181.82,
+  "wns_ns": -1.032,
+  "met": false,
+  "fmax_mhz": 153.1,
+  "luts": 1160,
+  "ffs": 1538,
+  "logic_levels": 14,
+  "startpoint": "cks_acc_reg[1]/C",
+  "endpoint": "d2_ck_reg/D",
+  "dsps": 0,
+  "bram": 0
+ },
+ {
+  "period_ns": 5.0,
+  "target_mhz": 200.0,
+  "wns_ns": -1.335,
+  "met": false,
+  "fmax_mhz": 157.9,
+  "luts": 1211,
+  "ffs": 1543,
+  "logic_levels": 10,
+  "startpoint": "hdr_reg[13][4]/C",
+  "endpoint": "d2_post_reg[0]/D",
+  "dsps": 0,
+  "bram": 0
+ }
+]

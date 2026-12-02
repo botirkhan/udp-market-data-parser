@@ -1,0 +1,76 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  model:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pytest
+      - run: pytest -q tests
+
+  lint:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Verilator
+        run: sudo apt-get update && sudo apt-get install -y verilator
+      - name: Lint RTL (-Wall)
+        run: |
+          verilator --version
+          verilator --lint-only -Wall --top-module mdp_parser rtl/mdp_parser.sv 2>&1 | tee lint.log
+          echo "warnings: $(grep -c '%Warning' lint.log || true)"
+          ! grep -q '%Error' lint.log
+
+  cocotb:
+    needs: model
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { variant: clean,            seed: 1, gap: 0,  ready: 100, expect: pass }
+          - { variant: clean,            seed: 2, gap: 30, ready: 70,  expect: pass }
+          - { variant: clean,            seed: 3, gap: 50, ready: 50,  expect: pass }
+          - { variant: BUG_VLAN_IGNORED, seed: 2, gap: 30, ready: 70,  expect: fail }
+          - { variant: BUG_IHL_FIXED,    seed: 2, gap: 30, ready: 70,  expect: fail }
+          - { variant: BUG_NO_CKSUM,     seed: 2, gap: 30, ready: 70,  expect: fail }
+          - { variant: BUG_FRAG_ACCEPT,  seed: 2, gap: 30, ready: 70,  expect: fail }
+          - { variant: BUG_PADDING,      seed: 2, gap: 30, ready: 70,  expect: fail }
+          - { variant: BUG_STRADDLE,     seed: 2, gap: 30, ready: 70,  expect: fail }
+          - { variant: BUG_NEXT_LEN,     seed: 2, gap: 30, ready: 70,  expect: fail }
+          - { variant: BUG_BACKPRESSURE, seed: 2, gap: 30, ready: 70,  expect: fail }
+    name: cocotb (${{ matrix.variant }}, seed ${{ matrix.seed }}, gap ${{ matrix.gap }}, ready ${{ matrix.ready }}, expect ${{ matrix.expect }})
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install Verilator + cocotb
+        run: |
+          sudo apt-get update && sudo apt-get install -y verilator
+          pip install cocotb==1.9.2
+      - name: Replay pcap
+        working-directory: tb/cocotb
+        run: |
+          BUG=""
+          if [ "${{ matrix.variant }}" != "clean" ]; then BUG="${{ matrix.variant }}"; fi
+          set +e
+          SEED=${{ matrix.seed }} GAP=${{ matrix.gap }} READY=${{ matrix.ready }} NPKTS=1500 make SIM=verilator BUG=$BUG > sim.log 2>&1
+          set -e
+          grep -E "MDP_RESULT|ERROR|FAIL=|PASS=" sim.log | head -20 || true
+          if grep -q "MDP_RESULT pass=1" sim.log && grep -q "FAIL=0" sim.log; then got=pass; else got=fail; fi
+          echo "result: $got (expected ${{ matrix.expect }})"
+          test "$got" = "${{ matrix.expect }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cocotb-${{ matrix.variant }}-s${{ matrix.seed }}
+          path: |
+            tb/cocotb/sim.log
+            tb/cocotb/results.xml
