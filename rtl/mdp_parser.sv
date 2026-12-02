@@ -90,7 +90,10 @@ module mdp_parser #(
 
   // IP-level fields straight from the header store (positions depend only on the VLAN tag)
   logic        vlan;
-  logic [15:0] etype, totlen, fragw;
+  logic [15:0] etype, totlen;
+  /* verilator lint_off UNUSEDSIGNAL */
+  logic [15:0] fragw;                 // [15:14] = reserved/DF flags, not needed
+  /* verilator lint_on UNUSEDSIGNAL */
   logic [7:0]  verihl, proto;
   logic [3:0]  ver, ihl, ihl_u;
   logic [31:0] dip;
@@ -148,12 +151,14 @@ module mdp_parser #(
   logic [63:0] d1_dat;
   logic [10:0] d1_k;
   logic [15:0] d1_navail;             // bytes of this frame up to and including this beat
-  logic [15:0] dport_r, ulen_r;
+  logic [15:0] dport_r;
   logic        ulen_bad_r, ulen_gt8_r;
   logic [2:0]  pend_lo_r, d1_hi_last;
   logic [16:0] p_end_r;               // u + UDP length: first byte after the UDP payload
 
-  logic [7:0]  a_port, a_len;
+  /* verilator lint_off UNUSEDSIGNAL */
+  logic [7:0]  a_port, a_len;         // byte offsets: only beat [7:3] and lane bit [2] used
+  /* verilator lint_on UNUSEDSIGNAL */
   logic [15:0] in_port, in_len;
   logic [3:0]  nkeep0;
   always_comb begin
@@ -181,7 +186,6 @@ module mdp_parser #(
         k0        <= s_tlast ? 11'd0 : (k0 == 11'h7ff ? k0 : k0 + 11'd1);
         if (k0 == 11'(a_port[7:3])) dport_r <= in_port;
         if (k0 == 11'(a_len[7:3])) begin
-          ulen_r     <= in_len;
           p_end_r    <= 17'(u_r) + 17'(in_len);
           pend_lo_r  <= 3'(u_r) + 3'(in_len) - 3'd1;      // lane of the last payload byte
           ulen_gt8_r <= in_len > 16'd8;
@@ -264,7 +268,7 @@ module mdp_parser #(
   logic [3:0]  code_pre, code_post;
   logic [15:0] base8;
   logic [16:0] p_start;
-  logic        fields_ok, pay1, ulen_bad, ip_ok, frag;
+  logic        fields_ok, pay1, ulen_bad, frag;
   logic [2:0]  lo1, hi1;
 
   always_comb begin
@@ -276,7 +280,6 @@ module mdp_parser #(
 `else
     frag     = fragw[13] || fragw[12:0] != 13'd0;
 `endif
-    ip_ok    = etype == 16'h0800 && ver == 4'd4 && ihl >= 4'd5;
 
     // full classification (only its value on the tlast beat is used, in d2)
     if      (d1_navail < 16'd14)                          code_pre = C_RUNT;
@@ -312,7 +315,10 @@ module mdp_parser #(
   // -------------------------------------------------------------------------------- stage d2
   logic        d2_v, d2_last, d2_pay, d2_ck;
   logic [63:0] d2_dat;
-  logic [2:0]  d2_lo, d2_hi;
+  logic [2:0]  d2_lo;
+  /* verilator lint_off UNUSEDSIGNAL */
+  logic [2:0]  d2_hi;                 // read only by the SVA checker (payload window)
+  /* verilator lint_on UNUSEDSIGNAL */
   logic [3:0]  d2_nb;
   logic [3:0]  d2_pre, d2_post;
 
@@ -410,6 +416,8 @@ module mdp_parser #(
 
   end
 
+  logic [4:0]  nb_off;
+  assign nb_off = 5'(d2_nb) + 5'(mpos[0]);
   logic        in_hdr_n, known_n, abort_n;
   logic [10:0] mpos_n, rem_n;
   always_comb begin
@@ -430,7 +438,7 @@ module mdp_parser #(
         if (known)        rem_n = rem_r - 11'(d2_nb);
         else if (len_now) begin
           known_n = 1'b1;
-          rem_n   = 11'(cur_len) - 11'(5'(d2_nb) + 5'(mpos[0]));
+          rem_n   = 11'(cur_len) - {6'b0, nb_off};
           if (len_bad) abort_n = 1'b1;
         end
       end

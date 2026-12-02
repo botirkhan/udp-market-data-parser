@@ -1,14 +1,14 @@
 <?xml version="1.0"?>
 <testsuite name="mdp_parser" tests="17" failures="0">
-  <testcase classname="mdp_parser" name="clean_seed100_line-rate" time="4.7"></testcase>
-  <testcase classname="mdp_parser" name="clean_seed1_stress" time="3.6"></testcase>
+  <testcase classname="mdp_parser" name="clean_seed100_line-rate" time="4.4"></testcase>
+  <testcase classname="mdp_parser" name="clean_seed1_stress" time="3.7"></testcase>
   <testcase classname="mdp_parser" name="clean_seed2_stress" time="3.7"></testcase>
-  <testcase classname="mdp_parser" name="clean_seed3_stress" time="3.8"></testcase>
+  <testcase classname="mdp_parser" name="clean_seed3_stress" time="3.7"></testcase>
   <testcase classname="mdp_parser" name="clean_seed4_stress" time="3.6"></testcase>
   <testcase classname="mdp_parser" name="clean_seed5_stress" time="3.7"></testcase>
-  <testcase classname="mdp_parser" name="clean_seed6_stress" time="3.6"></testcase>
-  <testcase classname="mdp_parser" name="clean_seed7_stress" time="3.9"></testcase>
-  <testcase classname="mdp_parser" name="clean_seed8_stress" time="3.7"></testcase>
+  <testcase classname="mdp_parser" name="clean_seed6_stress" time="3.7"></testcase>
+  <testcase classname="mdp_parser" name="clean_seed7_stress" time="3.8"></testcase>
+  <testcase classname="mdp_parser" name="clean_seed8_stress" time="3.6"></testcase>
   <testcase classname="mutants" name="BUG_VLAN_IGNORED"></testcase>
   <testcase classname="mutants" name="BUG_IHL_FIXED"></testcase>
   <testcase classname="mutants" name="BUG_NO_CKSUM"></testcase>

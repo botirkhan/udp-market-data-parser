@@ -50,7 +50,7 @@
    },
    "errors": [],
    "pass": true,
-   "time_s": 4.7,
+   "time_s": 4.4,
    "kinds": {
     "good": 1598,
     "arp": 101,
@@ -149,7 +149,7 @@
    },
    "errors": [],
    "pass": true,
-   "time_s": 3.6,
+   "time_s": 3.7,
    "kinds": {
     "good": 1594,
     "bad_cksum": 118,
@@ -347,7 +347,7 @@
    },
    "errors": [],
    "pass": true,
-   "time_s": 3.8,
+   "time_s": 3.7,
    "kinds": {
     "good": 1566,
     "wrong_port": 170,
@@ -644,7 +644,7 @@
    },
    "errors": [],
    "pass": true,
-   "time_s": 3.6,
+   "time_s": 3.7,
    "kinds": {
     "tcp": 119,
     "truncated": 88,
@@ -743,7 +743,7 @@
    },
    "errors": [],
    "pass": true,
-   "time_s": 3.9,
+   "time_s": 3.8,
    "kinds": {
     "good": 1586,
     "wrong_port": 144,
@@ -842,7 +842,7 @@
    },
    "errors": [],
    "pass": true,
-   "time_s": 3.7,
+   "time_s": 3.6,
    "kinds": {
     "good": 1633,
     "bad_cksum": 120,
